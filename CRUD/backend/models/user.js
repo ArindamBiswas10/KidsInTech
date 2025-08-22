@@ -1,4 +1,4 @@
-const {Schema} = require('mongoose');
+const { Schema, model } = require('mongoose');
 const ObjectId = Schema.Types.ObjectId;
 
 const userSchema = new Schema({
@@ -17,3 +17,5 @@ const userSchema = new Schema({
         minlength: 1
     },
 });
+
+module.exports = model('User', userSchema);
